@@ -1,242 +1,35 @@
-<!-- Animated Header with Working SVG -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aayush%20Mahesh%20Mishra&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20React%20Expert%20%7C%20Python%20Specialist&descAlignY=55&descAlign=50&descSize=18"/>
-</div>
-
-<!-- Working Typing Animation -->
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&color=00D4FF&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+from+India;React+%7C+Python+%7C+Django;Building+Scalable+Web+Applications;Passionate+Problem+Solver;Open+to+Opportunities" 
-    alt="Typing Animation" 
-  />
-</p>
+# 💫 About Me:
+I'm Aayush Mahesh Mishra, a full-stack developer from India with 3+ years of experience building web applications end to end. I work mainly with React on the front end and Python/Django on the back end, backed by MongoDB, MySQL, or Firebase depending on the shape of the data. I like owning a feature completely — from schema to shipped UI — rather than handing pieces off along the way.
 
 
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-m-mishra-01227725b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maayush081@gmail.com)
 
-<!-- Animated Wave Divider -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-<!-- About Me with Floating Elements -->
-<div align="center">
-  <h2>
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-    About Me
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-  </h2>
-</div>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=aayushmishra321&theme=merko&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=aayushmishra321&theme=merko&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aayushmishra321&theme=merko&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-<table align="center">
-<tr>
-<td width="60%" valign="top">
+## 🥧 Most Used Languages
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aayushmishra321&theme=merko&hide_border=true&layout=pie)
 
-### 👨‍💻 Who Am I?
+## 📈 Contribution Graph
+![](https://github-readme-activity-graph.vercel.app/graph?username=aayushmishra321&theme=react-dark&hide_border=true&area=true)
 
-I'm **Aayush Mahesh Mishra**, a passionate **Full Stack Developer** from India 🇮🇳 with **3+ years** of hands-on experience in building scalable web applications.
+## 🗓️ Contribution Calendar
+![](https://ghchart.rshah.org/409ba5/aayushmishra321)
 
-### 🎯 What I Specialize In:
-- **Frontend Magic**: React.js, JavaScript ES6+, HTML5, CSS3, Bootstrap
-- **Backend Power**: Python, Django, RESTful APIs, Database Design  
-- **Database Mastery**: MongoDB, MySQL, Firebase
-- **Currently Learning**: GSAP Animations, Vanta.js, Advanced React Patterns
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🚀 My Mission:
-Transforming complex business requirements into elegant, user-friendly digital solutions that make a real impact.
+---
+[![](https://komarev.com/ghpvc/?username=aayushmishra321&icon=9&color=blue)](https://visitcount.itsvg.in)
 
-</td>
-<td width="40%" align="center">
+  ## 💰 You can help me by Donating
+  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/aayushmishra321)
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Coding GIF"/>
-
-<br/><br/>
-
-**🔥 Quick Stats:**
-- 💼 **15+ Projects Completed**
-- 🏆 **3+ Years Experience** 
-- ☕ **1000+ Cups of Coffee**
-- 🌙 **500+ Late Night Coding Sessions**
-
-</td>
-</tr>
-</table>
-
-<!-- Animated Divider -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
-
-<!-- Tech Stack with Floating Icons -->
-<div align="center">
-  <h2>
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="35">
-    Tech Stack Arsenal
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="35">
-  </h2>
-</div>
-
-
-<!-- Frontend Stack -->
-<div align="center">
-  <h3>🎨 Frontend Development</h3>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-</div>
-
-<!-- Backend Stack -->
-<div align="center">
-  <h3>⚡ Backend Development</h3>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase"/>
-</div>
-
-<!-- Learning Stack -->
-<div align="center">
-  <h3>🚀 Currently Mastering</h3>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" alt="GSAP"/>
-  <img src="https://img.shields.io/badge/Vanta.js-FF6B6B?style=for-the-badge&logo=javascript&logoColor=white" alt="Vanta.js"/>
-  <img src="https://img.shields.io/badge/Advanced%20React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Advanced React"/>
-</div>
-
-<!-- Animated Divider -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
-
-<!-- Animated Divider -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
-
-<!-- GitHub Stats with Animations -->
-<div align="center">
-  <h2>
-    <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-    GitHub Analytics Dashboard
-    <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  </h2>
-</div>
-
-
-
-<!-- Profile Summary Cards -->
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aayushmishra321&theme=github_dark" alt="Profile Summary"/>
-</div>
-
-<br/>
-
-<!-- Contribution Stats -->
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aayushmishra321&theme=github_dark" alt="Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aayushmishra321&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
-</div>
-
-
-
-
-<!-- Activity Graph -->
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayushmishra321&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&area=true&hide_border=true&custom_title=Aayush's%20Contribution%20Activity" alt="Activity Graph"/>
-</div>
-
-
-<!-- Animated Divider -->
-<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
-
-<!-- Skills & Experience -->
-<div align="center">
-  <h2>
-    <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-    contact & Support
-    <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-  </h2>
-</div>
-
-<table align="center">
-<tr>
-<td width="50%" align="center">
-
-<!-- Connect Section -->
-<div align="center">
-  <h2>
-    <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-    Let's Build Amazing Things Together
-    <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35">
-  </h2>
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/aayush-m-mishra-01227725b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:Maayush081@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/aayushmishra321" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
-
-<!-- Availability Status -->
-<div align="center">
-  <h3>🚀 Currently Available For:</h3>
-  <img src="https://img.shields.io/badge/💼%20Freelance%20Projects-OPEN-brightgreen?style=for-the-badge&labelColor=1a1a1a"/>
-  <img src="https://img.shields.io/badge/🤝%20Collaborations-WELCOME-blue?style=for-the-badge&labelColor=1a1a1a"/>
-  <img src="https://img.shields.io/badge/💡%20Full%20Time%20Roles-INTERESTED-orange?style=for-the-badge&labelColor=1a1a1a"/>
-</div>
-
-<!-- Fun Interactive Section -->
-<div align="center">
-  <details>
-    <summary><h3>🎉 Fun Developer Facts (Click to reveal!)</h3></summary>
-    <br/>
-    
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🎮 When I'm Not Coding
-- 🏃‍♂️ Playing outdoor sports
-- 📚 Reading tech blogs & articles  
-- 🎵 Listening to coding playlists
-- 🌱 Learning new technologies
-- ♟️ Playing chess online
-
-</td>
-<td align="center" width="50%">
-
-### ☕ Developer Quirks
-- 🌙 Most productive at 2 AM
-- 🐛 Debug with console.log() (no shame!)
-- 📱 Phone wallpaper is code
-- 🤝 Stack Overflow is my best friend
-- 😅 Git commit messages: "fix", "update", "final"
-
-</td>
-</tr>
-</table>
-
-<br/>
-<img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="200" alt="Celebration GIF"/>
-<br/>
-<img src="https://img.shields.io/badge/🎉%20Achievement%20Unlocked-Easter%20Egg%20Hunter!-gold?style=for-the-badge&labelColor=1a1a1a"/>
-
-  </details>
-</div>
-
-<!-- Animated Footer -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=70"/>
-</div>
-
-<!-- Final Message -->
-<div align="center">
-  <h3>💫 "First, solve the problem. Then, write the code." - John Johnson</h3>
   
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00d4ff&center=true&vCenter=true&width=600&lines=Thanks+for+checking+out+my+profile!+🚀;Let's+build+something+amazing+together!+✨;Happy+coding!+Keep+learning!+📚" alt="Footer Message"/>
-</div>
-
-<!-- Working Snake Animation Alternative -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</div>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
