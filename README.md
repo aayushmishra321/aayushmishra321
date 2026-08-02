@@ -19,9 +19,6 @@ I'm Aayush Mahesh Mishra, a full-stack developer from India with 3+ years of exp
 ## 📈 Contribution Graph
 ![](https://github-readme-activity-graph.vercel.app/graph?username=aayushmishra321&theme=react-dark&hide_border=true&area=true)
 
-## 🗓️ Contribution Calendar
-![](https://ghchart.rshah.org/409ba5/aayushmishra321)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
