@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Aayush Mahesh Mishra, a full-stack developer from India with 3+ years of experience building web applications end to end. I work mainly with React on the front end and Python/Django on the back end, backed by MongoDB, MySQL, or Firebase depending on the shape of the data. I like owning a feature completely — from schema to shipped UI — rather than handing pieces off along the way.
+I'm Aayush Mahesh Mishra, a full-stack developer from India and a 2026 B.Tech IT graduate, building web applications end to end. I work mainly with React on the front end and Python/Django on the back end, backed by MongoDB, MySQL, or Firebase depending on the shape of the data. I like owning a feature completely — from schema to shipped UI — rather than handing pieces off along the way.
 
 
 ## 🌐 Socials:
