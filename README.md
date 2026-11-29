@@ -2,9 +2,9 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Aayush Mishra | Backend, data and systems | Open to opportunities" />
 
-<a href="https://aayushmishraportfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-65EAD4?style=for-the-badge&logo=googlechrome&logoColor=0e1724" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/aayush-m-mishra-01227725b/"><img src="https://img.shields.io/badge/LINKEDIN-162638?style=for-the-badge&logo=linkedin&logoColor=65EAD4" alt="LinkedIn" /></a>
-<a href="mailto:Maayush081@gmail.com"><img src="https://img.shields.io/badge/CONTACT-162638?style=for-the-badge&logo=gmail&logoColor=65EAD4" alt="Email" /></a>
+<a href="https://aayushmishraportfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-2429BB?style=for-the-badge&logo=googlechrome&logoColor=ffffff" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/aayush-m-mishra-01227725b/"><img src="https://img.shields.io/badge/LINKEDIN-262E3C?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" /></a>
+<a href="mailto:Maayush081@gmail.com"><img src="https://img.shields.io/badge/CONTACT-262E3C?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" /></a>
 
 <sub>[Engineering profile](#01--engineering-profile) &nbsp; / &nbsp; [Selected builds](#02--selected-builds) &nbsp; / &nbsp; [Toolkit](#03--engineering-toolkit) &nbsp; / &nbsp; [Activity](#05--development-activity)</sub>
 
@@ -12,59 +12,13 @@
 
 ## 01 / Engineering profile
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### What I build
-
 I'm an Information Technology graduate focused on backend engineering, databases and application development. I enjoy tracing problems to their root cause, connecting application layers and making software easier to understand and maintain.
 
-I care about the logic behind an interface as much as the experience it provides.
+**Mumbai, India** · **B.Tech IT, SAKEC (2026)** · **CGPA: 8.01 / 10** · **Open to work**
 
-</td>
-<td width="40%" valign="top">
-
-### Developer snapshot
-
-| | |
-| :--- | :--- |
-| **Based in** | Mumbai, India |
-| **Education** | B.Tech IT, SAKEC |
-| **Class of** | 2026 |
-| **CGPA** | 8.01 / 10 |
-| **Focus** | Backend & databases |
-| **Status** | Open to work |
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**01 / APPLICATION LAYER**
-
-REST APIs, authentication, business logic and integrations.
-
-</td>
-<td width="33%" valign="top">
-
-**02 / DATA LAYER**
-
-Relational and document databases, SQL queries and persistence.
-
-</td>
-<td width="33%" valign="top">
-
-**03 / SYSTEM FOUNDATIONS**
-
-Debugging, networking fundamentals, problem solving and version control.
-
-</td>
-</tr>
-</table>
+| Application layer | Data layer | System foundations |
+| :--- | :--- | :--- |
+| REST APIs, authentication, business logic and integrations | SQL, document databases and persistence | Debugging, networking, problem solving and version control |
 
 ## 02 / Selected builds
 
@@ -83,9 +37,11 @@ A food ordering platform connecting customer ordering flows, administration, app
 | Data | MongoDB |
 | Integration | Razorpay payments |
 
-<a href="https://github.com/aayushmishra321/tosswell-food-platform"><img src="https://img.shields.io/badge/EXPLORE_SOURCE-65EAD4?style=for-the-badge&logo=github&logoColor=0e1724" alt="Explore Tosswell source code" /></a>
+<a href="https://github.com/aayushmishra321/tosswell-food-platform"><img src="https://img.shields.io/badge/EXPLORE_SOURCE-2429BB?style=for-the-badge&logo=github&logoColor=ffffff" alt="Explore Tosswell source code" /></a>
 
 ### Project index
+
+<sub>Selected applications / Click any illustration to explore its source.</sub>
 
 <table>
 <tr>
@@ -230,8 +186,8 @@ Explore additional projects, experiments and learning work.
 
 <div align="center">
 
-<a href="https://github.com/aayushmishra321"><img src="https://github-readme-stats.vercel.app/api?username=aayushmishra321&show_icons=true&hide_border=true&bg_color=0e1724&title_color=65ead4&text_color=c4d1e1&icon_color=a9f17c" width="49%" alt="GitHub statistics" /></a>
-<a href="https://github.com/aayushmishra321?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushmishra321&layout=compact&hide_border=true&bg_color=0e1724&title_color=65ead4&text_color=c4d1e1" width="49%" alt="Repository language distribution" /></a>
+<a href="https://github.com/aayushmishra321"><img src="https://github-readme-stats.vercel.app/api?username=aayushmishra321&show_icons=true&hide_border=true&bg_color=f5f3ee&title_color=2429bb&text_color=414b5b&icon_color=2429bb" width="49%" alt="GitHub statistics" /></a>
+<a href="https://github.com/aayushmishra321?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushmishra321&layout=compact&hide_border=true&bg_color=f5f3ee&title_color=2429bb&text_color=414b5b&icon_color=2429bb" width="49%" alt="Repository language distribution" /></a>
 
 <a href="https://github.com/aayushmishra321#year-list-container"><img src="./assets/commit-activity.svg" width="100%" alt="Selected repository commit activity, September 1 to November 29, 2026: 27 commits" /></a>
 
@@ -253,6 +209,6 @@ I'm interested in entry-level software engineering, backend development and data
 
 [Portfolio](https://aayushmishraportfolio.vercel.app/) &nbsp; / &nbsp; [Email](mailto:Maayush081@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/aayushmishra321)
 
-<sub>AM / BUILT WITH CURIOSITY</sub>
+<sub>AM / ENGINEERING PORTFOLIO</sub>
 
 </div>
