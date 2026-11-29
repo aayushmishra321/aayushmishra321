@@ -1,12 +1,51 @@
 # 💫 About Me:
-I'm Aayush Mahesh Mishra, a full-stack developer from India and a 2026 B.Tech IT graduate, building web applications end to end. I work mainly with React on the front end and Python/Django on the back end, backed by MongoDB, MySQL, or Firebase depending on the shape of the data. I like owning a feature completely — from schema to shipped UI — rather than handing pieces off along the way.
 
+<a href="https://github.com/aayushmishra321">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=00D084&vCenter=true&width=640&lines=%24+curl+-X+GET+%2Fapi%2Fdeveloper%2Faayush;HTTP%2F1.1+200+OK;%7B+%22role%22%3A+%22backend+%26+database+developer%22+%7D;%7B+%22status%22%3A+%22open+to+full-time+roles%22+%7D" alt="Typing terminal animation" />
+</a>
+
+I'm **Aayush Mahesh Mishra**, a **backend and database developer** from India and a 2026 B.Tech IT graduate (SAKEC Mumbai). I build REST APIs, authentication, payments and the databases behind them. I like tracing a problem to its root cause and I care about code that stays reliable.
+
+> 🟢 **Open to full-time roles, available immediately.**
+
+```http
+GET /api/developer/aayush-mishra HTTP/1.1
+Host: aayushmishraportfolio.vercel.app
+Accept: application/json
+```
+
+```json
+{
+  "status": 200,
+  "name": "Aayush Mishra",
+  "role": "Backend and database developer",
+  "education": "B.Tech IT, SAKEC Mumbai (2026)",
+  "availability": "immediately",
+  "open_to": "full-time roles",
+  "builds": ["REST APIs", "authentication", "payments", "databases"],
+  "mindset": [
+    "trace every problem to its root cause",
+    "write code that stays reliable"
+  ]
+}
+```
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-m-mishra-01227725b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maayush081@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f2328?logo=googlechrome&logoColor=white)](https://aayushmishraportfolio.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayush-m-mishra-01227725b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Maayush081@gmail.com)
+
+## 🚀 Projects:
+
+| Method | Project | What it is | Stack |
+| :---: | --- | --- | --- |
+| ![POST](https://img.shields.io/badge/POST-00d084?style=flat-square) | [**Tosswell Food Platform**](https://github.com/aayushmishra321/tosswell-food-platform) | Food ordering backend with Razorpay payments | `Node.js` `Express` `MongoDB` |
+| ![GET](https://img.shields.io/badge/GET-0A66C2?style=flat-square) | [**Dental Clinic Management**](https://github.com/aayushmishra321/Dentalmanagement-) | Clinic backend built on a REST API | `Django REST Framework` |
+| ![PUT](https://img.shields.io/badge/PUT-f0883e?style=flat-square) | [**Hospital Management System**](https://github.com/aayushmishra321/hospital-management-system_Version1) | Hospital management application | `TypeScript` |
+| ![POST](https://img.shields.io/badge/POST-00d084?style=flat-square) | [**AI Resume Analyzer**](https://github.com/aayushmishra321/AI-Resume-Analyzer) | Resume analysis powered by Gemini | `JavaScript` |
+| ![GET](https://img.shields.io/badge/GET-0A66C2?style=flat-square) | [**Helpdesk Ticketing System**](https://github.com/aayushmishra321/helpdesk-ticketing-system) | Support ticket management | `Python` |
+| ![GET](https://img.shields.io/badge/GET-0A66C2?style=flat-square) | [**Travel Planner**](https://github.com/aayushmishra321/Travel-Planner) | Trip planning app with a live demo | `JavaScript` |
 
 # 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge&logo=django&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/celery-%23a9cc54.svg?style=for-the-badge&logo=celery&logoColor=ddf4a4) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=aayushmishra321&theme=merko&hide_border=true&include_all_commits=false&count_private=false)<br/>
@@ -23,7 +62,10 @@ I'm Aayush Mahesh Mishra, a full-stack developer from India and a 2026 B.Tech IT
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+```
+HTTP/1.1 200 OK  ·  Connection: open  ·  Hiring: welcome
+```
+
 [![](https://komarev.com/ghpvc/?username=aayushmishra321&icon=9&color=blue)](https://visitcount.itsvg.in)
 
-  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
