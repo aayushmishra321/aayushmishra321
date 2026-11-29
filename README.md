@@ -91,7 +91,7 @@ A food ordering platform connecting customer ordering flows, administration, app
 <tr>
 <td width="50%" valign="top">
 
-<sub>02 / HEALTHCARE SYSTEMS</sub>
+<a href="https://github.com/aayushmishra321/Dentalmanagement-"><img src="./assets/project-dental.svg" width="100%" alt="Dental Clinic project illustration" /></a>
 
 #### [Dental Clinic Management](https://github.com/aayushmishra321/Dentalmanagement-)
 
@@ -104,7 +104,7 @@ Clinic management backend built around REST APIs.
 </td>
 <td width="50%" valign="top">
 
-<sub>03 / HEALTHCARE SYSTEMS</sub>
+<a href="https://github.com/aayushmishra321/hospital-management-system_Version1"><img src="./assets/project-hospital.svg" width="100%" alt="Hospital System project illustration" /></a>
 
 #### [Hospital Management System](https://github.com/aayushmishra321/hospital-management-system_Version1)
 
@@ -119,7 +119,7 @@ Application for managing hospital workflows.
 <tr>
 <td width="50%" valign="top">
 
-<sub>04 / APPLIED AI</sub>
+<a href="https://github.com/aayushmishra321/AI-Resume-Analyzer"><img src="./assets/project-resume.svg" width="100%" alt="AI Resume Analyzer project illustration" /></a>
 
 #### [AI Resume Analyzer](https://github.com/aayushmishra321/AI-Resume-Analyzer)
 
@@ -132,7 +132,7 @@ Resume analysis powered by Gemini.
 </td>
 <td width="50%" valign="top">
 
-<sub>05 / IT OPERATIONS</sub>
+<a href="https://github.com/aayushmishra321/helpdesk-ticketing-system"><img src="./assets/project-helpdesk.svg" width="100%" alt="Helpdesk Ticketing project illustration" /></a>
 
 #### [Helpdesk Ticketing System](https://github.com/aayushmishra321/helpdesk-ticketing-system)
 
@@ -147,7 +147,7 @@ Support ticket organization and management.
 <tr>
 <td width="50%" valign="top">
 
-<sub>06 / WEB APPLICATIONS</sub>
+<a href="https://github.com/aayushmishra321/Travel-Planner"><img src="./assets/project-travel.svg" width="100%" alt="Travel Planner project illustration" /></a>
 
 #### [Travel Planner](https://github.com/aayushmishra321/Travel-Planner)
 
@@ -160,7 +160,7 @@ Trip planning application with a live demo.
 </td>
 <td width="50%" valign="top">
 
-<sub>07 / EXPLORATION</sub>
+<a href="https://github.com/aayushmishra321?tab=repositories"><img src="./assets/project-explore.svg" width="100%" alt="Explore more project illustration" /></a>
 
 #### [All repositories](https://github.com/aayushmishra321?tab=repositories)
 
@@ -233,7 +233,11 @@ Explore additional projects, experiments and learning work.
 <a href="https://github.com/aayushmishra321"><img src="https://github-readme-stats.vercel.app/api?username=aayushmishra321&show_icons=true&hide_border=true&bg_color=0e1724&title_color=65ead4&text_color=c4d1e1&icon_color=a9f17c" width="49%" alt="GitHub statistics" /></a>
 <a href="https://github.com/aayushmishra321?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aayushmishra321&layout=compact&hide_border=true&bg_color=0e1724&title_color=65ead4&text_color=c4d1e1" width="49%" alt="Repository language distribution" /></a>
 
-<a href="https://github.com/aayushmishra321"><img src="https://github-readme-activity-graph.vercel.app/graph?username=aayushmishra321&bg_color=0e1724&color=c4d1e1&line=65ead4&point=a9f17c&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" /></a>
+<a href="https://github.com/aayushmishra321#year-list-container"><img src="./assets/commit-activity.svg" width="100%" alt="Selected repository commit activity, September 1 to November 29, 2026: 27 commits" /></a>
+
+<sub>Snapshot of authored default-branch commits in the six featured repositories, through November 29, 2026 (UTC). Not a count of all GitHub contributions.</sub>
+
+**[View live GitHub contribution calendar](https://github.com/aayushmishra321#year-list-container)**
 
 <sub>Language statistics reflect public repository composition, not proficiency.</sub>
 
